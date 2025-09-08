@@ -1,12 +1,41 @@
-# React + Vite
+# 🍔 Food Ordering App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-featured **React-based food ordering platform** that allows users to sign up, sign in, browse a menu, filter items by category, add items to a cart, apply promo codes, and proceed to checkout.  
+The application manages state efficiently using **React Context API** and **useReducer**, with **React Router** for navigation, and provides a seamless and interactive user experience.
 
-Currently, two official plugins are available:
+---
+ 
+- **Menu Browsing** – Browse food items with category-wise filtering  
+- **Cart Management** – Add, remove, and update item quantities in the cart  
+-  **Promo Code Support** – Apply discount codes at checkout  
+-  **Checkout Flow** – Order summary and confirmation  
+-  **Responsive UI** – Works smoothly on desktop and mobile  
+-  **Global State Management** – Context API + useReducer for cart & menu
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
+- **React** – Frontend framework  
+- **React Router** – Page navigation  
+- **Context API + useReducer** – State management (Cart + Auth)  
+- **CSS** – Styling & responsiveness
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📸 Screenshots
+
+### Home Page
+![Home Page](./screenshots/home.png)
+
+### Sign In Page
+![Sign In Page](./screenshots/signin.png)
+
+### Menu Section 
+![Menu Section](./screenshots/menu1.png)
+![Menu Section](./screenshots/menu2.png)
+
+### 🛒 Cart Page
+![Cart Page](./screenshots/cart.png)
+
+### Place Order Page
+![Place Order Page](./screenshots/place-order.png)
