@@ -14,7 +14,7 @@ The application manages state efficiently using **React Context API** and **useR
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 - **React** – Frontend framework  
 - **React Router** – Page navigation  
 - **Context API + useReducer** – State management (Cart + Auth)  
@@ -22,7 +22,7 @@ The application manages state efficiently using **React Context API** and **useR
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 ### Home Page
 ![Home Page](./screenshots/home.png)
@@ -30,11 +30,13 @@ The application manages state efficiently using **React Context API** and **useR
 ### Sign In Page
 ![Sign In Page](./screenshots/signin.png)
 
-### Menu Section 
+### Menu Section
+ ## 1
 ![Menu Section](./screenshots/menu1.png)
+ ## 2
 ![Menu Section](./screenshots/menu2.png)
 
-### 🛒 Cart Page
+### Cart Page
 ![Cart Page](./screenshots/cart.png)
 
 ### Place Order Page
